@@ -1,0 +1,403 @@
+/* Adapted from the compact academic homepage design used by Jon Barron. */
+
+:root {
+  --bg: #ffffff;
+  --surface: #f8f8f6;
+  --border: #e7e7e2;
+  --text: #171717;
+  --muted: #65625d;
+  --accent: #1772d0;
+  --accent-hover: #e17a18;
+  --warm: #f5efe6;
+  --font-sans: "Lato", Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--accent-hover);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent-hover);
+  outline-offset: 3px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+.page {
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 12px 8px 30px;
+}
+
+.bio {
+  display: flex;
+  align-items: center;
+  min-height: 360px;
+}
+
+.bio-text {
+  width: 64%;
+  padding: 26px 4% 20px;
+}
+
+.bio-photo {
+  width: 36%;
+  padding: 20px 4%;
+}
+
+.bio-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 58% 55%;
+  border-radius: 50%;
+  background: var(--warm);
+}
+
+.name {
+  margin-bottom: 16px;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.22;
+  text-align: center;
+}
+
+.chinese-name {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.bio-links {
+  margin-top: 17px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.bio-links span {
+  padding: 0 7px;
+}
+
+.content-section {
+  margin-top: 18px;
+}
+
+.section-header {
+  padding: 18px 26px 12px;
+}
+
+.section-header h2 {
+  margin-bottom: 7px;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.section-header p {
+  color: #35322f;
+}
+
+.papers {
+  display: flex;
+  flex-direction: column;
+}
+
+.paper {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: center;
+  padding: 9px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.paper:last-child {
+  border-bottom: 0;
+}
+
+.paper-media {
+  padding: 10px 16px 10px 8px;
+}
+
+.paper-image {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 8 / 5;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.paper-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 180ms ease;
+}
+
+.paper-image:hover img {
+  transform: scale(1.015);
+}
+
+.paper-info {
+  padding: 9px 10px;
+}
+
+.paper-title {
+  margin-bottom: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.paper-title a {
+  color: var(--accent);
+}
+
+.paper-authors {
+  color: #36322e;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.paper-venue {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.paper-desc {
+  margin: 9px 0 0;
+  color: #35322f;
+  line-height: 1.48;
+}
+
+.award {
+  color: #c64848;
+}
+
+.education-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  margin: 0 8px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.education-mark {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: var(--warm);
+  color: #423c35;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.education-row h3 {
+  margin-bottom: 3px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.education-degree,
+.education-gpa {
+  margin: 0;
+  color: var(--muted);
+}
+
+.education-gpa {
+  margin-top: 2px;
+  font-weight: 700;
+}
+
+.award-list {
+  margin: 0 8px;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.award-list li {
+  display: grid;
+  grid-template-columns: 126px minmax(0, 1fr);
+  gap: 16px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.award-list li:last-child {
+  border-bottom: 0;
+}
+
+.award-year {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.site-footer {
+  padding: 30px 16px 0;
+  color: #8a857e;
+  font-size: 13px;
+  text-align: right;
+}
+
+@media (max-width: 680px) {
+  .page {
+    padding: 0 0 24px;
+  }
+
+  .bio {
+    flex-direction: column-reverse;
+    padding-top: 20px;
+  }
+
+  .bio-text,
+  .bio-photo {
+    width: 100%;
+  }
+
+  .bio-text {
+    padding: 20px 20px 8px;
+  }
+
+  .bio-photo {
+    padding: 4px 20px 0;
+    text-align: center;
+  }
+
+  .bio-photo img {
+    width: 172px;
+    margin: 0 auto;
+  }
+
+  .name {
+    margin-bottom: 13px;
+    font-size: 29px;
+  }
+
+  .chinese-name {
+    font-size: 16px;
+  }
+
+  .section-header {
+    padding: 20px 20px 12px;
+  }
+
+  .paper {
+    grid-template-columns: 140px minmax(0, 1fr);
+    padding: 8px 8px;
+  }
+
+  .paper-media {
+    padding: 8px 10px 8px 4px;
+  }
+
+  .paper-info {
+    padding: 8px 5px;
+  }
+
+  .paper-title {
+    font-size: 15px;
+  }
+
+  .paper-authors,
+  .paper-venue,
+  .paper-desc {
+    font-size: 13px;
+  }
+
+  .paper-desc {
+    margin-top: 7px;
+  }
+
+  .education-row {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 14px;
+    margin: 0 16px;
+    padding: 16px;
+  }
+
+  .education-mark {
+    width: 58px;
+    height: 58px;
+    font-size: 11px;
+  }
+
+  .award-list {
+    margin: 0 16px;
+  }
+
+  .award-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+    padding: 13px 16px;
+  }
+
+  .site-footer {
+    padding-right: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .paper-image img {
+    transition: none;
+  }
+}
