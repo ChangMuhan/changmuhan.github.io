@@ -232,10 +232,14 @@ h3 {
 .education-mark {
   display: grid;
   place-items: center;
-  color: #423c35;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+}
+
+.education-mark img {
+  display: block;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .education-row h3 {
@@ -258,6 +262,24 @@ h3 {
 .education-gpa {
   margin-top: 2px;
   font-weight: 700;
+}
+
+.experience-list {
+  margin: 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-list li {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 16px;
+  padding: 14px 18px;
+}
+
+.experience-date {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
 }
 
 .award-list {
@@ -361,17 +383,18 @@ h3 {
     padding: 16px;
   }
 
-  .education-mark {
+  .education-mark img {
     width: 58px;
     height: 58px;
-    font-size: 11px;
   }
 
-  .award-list {
+  .award-list,
+  .experience-list {
     margin: 0 16px;
   }
 
-  .award-list li {
+  .award-list li,
+  .experience-list li {
     grid-template-columns: 1fr;
     gap: 2px;
     padding: 13px 16px;
