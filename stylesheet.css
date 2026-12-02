@@ -227,18 +227,11 @@ h3 {
   gap: 18px;
   margin: 0 8px;
   padding: 20px;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--surface);
 }
 
 .education-mark {
   display: grid;
   place-items: center;
-  width: 76px;
-  height: 76px;
-  border-radius: 50%;
-  background: var(--warm);
   color: #423c35;
   font-size: 13px;
   font-weight: 700;
@@ -252,9 +245,14 @@ h3 {
 }
 
 .education-degree,
+.education-dates,
 .education-gpa {
   margin: 0;
   color: var(--muted);
+}
+
+.education-dates {
+  margin-top: 2px;
 }
 
 .education-gpa {
@@ -266,9 +264,6 @@ h3 {
   margin: 0 8px;
   padding: 0;
   list-style: none;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--surface);
 }
 
 .award-list li {
@@ -276,11 +271,6 @@ h3 {
   grid-template-columns: 126px minmax(0, 1fr);
   gap: 16px;
   padding: 14px 18px;
-  border-bottom: 1px solid var(--border);
-}
-
-.award-list li:last-child {
-  border-bottom: 0;
 }
 
 .award-year {
